@@ -1,11 +1,13 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>AI Career Agent - Your AI Career Companion</title>
+  <title>CareerCopilot - Your AI Career Companion</title>
   <!-- Outfit Google Font -->
-  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap"
+    rel="stylesheet">
   <!-- Font Awesome -->
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
   <!-- ChartJS -->
@@ -13,6 +15,7 @@
   <!-- Styling -->
   <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
 
   <!-- Auth Screen Container -->
@@ -23,7 +26,7 @@
         <h1>AI Career Agent</h1>
       </div>
       <p class="subtitle">Your AI Career Companion</p>
-      
+
       <div class="tabs">
         <button id="loginTab" class="tab-btn active" onclick="switchAuthTab('login')">Login</button>
         <button id="signupTab" class="tab-btn" onclick="switchAuthTab('signup')">Sign Up</button>
@@ -56,7 +59,7 @@
           <span>Your AI Career Companion</span>
         </div>
       </div>
-      
+
       <nav class="sidebar-nav">
         <a href="#" class="nav-item active" onclick="switchTab('dashboard')">
           <i class="fa-solid fa-grid-2"></i> Dashboard
@@ -89,7 +92,8 @@
         <i class="fa-solid fa-crown crown-icon"></i>
         <h3>Go Premium</h3>
         <p>Unlock all AI features</p>
-        <button class="upgrade-btn" onclick="alert('Upgrade checkout simulation!')">Upgrade Now <i class="fa-solid fa-arrow-right"></i></button>
+        <button class="upgrade-btn" onclick="alert('Upgrade checkout simulation!')">Upgrade Now <i
+            class="fa-solid fa-arrow-right"></i></button>
       </div>
 
       <!-- User Profile Card -->
@@ -111,7 +115,7 @@
 
     <!-- Main Content Area -->
     <main class="main-content">
-      
+
       <!-- Dashboard Tab -->
       <section id="dashboardTab" class="content-section">
         <!-- Top Bar Header -->
@@ -156,7 +160,8 @@
             <div class="action-card-body">
               <h3>Upload Resume</h3>
               <p>AI will analyze your profile</p>
-              <a href="#" class="action-link purple" onclick="switchTab('resume')">Upload Now <i class="fa-solid fa-arrow-right"></i></a>
+              <a href="#" class="action-link purple" onclick="switchTab('resume')">Upload Now <i
+                  class="fa-solid fa-arrow-right"></i></a>
             </div>
           </div>
 
@@ -168,7 +173,8 @@
             <div class="action-card-body">
               <h3>Autopilot Search</h3>
               <p>AI finds best job matches</p>
-              <a href="#" class="action-link blue" onclick="startAutopilotPipeline()">Start Search <i class="fa-solid fa-arrow-right"></i></a>
+              <a href="#" class="action-link blue" onclick="startAutopilotPipeline()">Start Search <i
+                  class="fa-solid fa-arrow-right"></i></a>
             </div>
           </div>
 
@@ -180,7 +186,8 @@
             <div class="action-card-body">
               <h3>Review & Apply</h3>
               <p>Review and apply with ease</p>
-              <a href="#" class="action-link green" onclick="switchTab('jobs')">View Queue <i class="fa-solid fa-arrow-right"></i></a>
+              <a href="#" class="action-link green" onclick="switchTab('jobs')">View Queue <i
+                  class="fa-solid fa-arrow-right"></i></a>
             </div>
           </div>
 
@@ -207,7 +214,8 @@
           <div class="card stat-card">
             <h3 class="card-title" style="margin-bottom:15px;">Agent Activity Logs</h3>
             <div class="logs-container" id="logsContainer">
-              <p class="placeholder-text">No active job applications tracked. Run an "Autonomous Job Hunt" to populate.</p>
+              <p class="placeholder-text">No active job applications tracked. Run an "Autonomous Job Hunt" to populate.
+              </p>
             </div>
           </div>
 
@@ -236,7 +244,8 @@
                   <strong>80%</strong>
                 </div>
                 <div class="progress-track">
-                  <div class="progress-fill" style="width: 80%; background: linear-gradient(to right, #6366f1, #a855f7);"></div>
+                  <div class="progress-fill"
+                    style="width: 80%; background: linear-gradient(to right, #6366f1, #a855f7);"></div>
                 </div>
               </div>
               <!-- Python -->
@@ -246,7 +255,8 @@
                   <strong>70%</strong>
                 </div>
                 <div class="progress-track">
-                  <div class="progress-fill" style="width: 70%; background: linear-gradient(to right, #3b82f6, #0ea5e9);"></div>
+                  <div class="progress-fill"
+                    style="width: 70%; background: linear-gradient(to right, #3b82f6, #0ea5e9);"></div>
                 </div>
               </div>
               <!-- AI/ML -->
@@ -256,7 +266,8 @@
                   <strong>60%</strong>
                 </div>
                 <div class="progress-track">
-                  <div class="progress-fill" style="width: 60%; background: linear-gradient(to right, #10b981, #34d399);"></div>
+                  <div class="progress-fill"
+                    style="width: 60%; background: linear-gradient(to right, #10b981, #34d399);"></div>
                 </div>
               </div>
               <!-- Communication -->
@@ -266,7 +277,8 @@
                   <strong>90%</strong>
                 </div>
                 <div class="progress-track">
-                  <div class="progress-fill" style="width: 90%; background: linear-gradient(to right, #f59e0b, #fbbf24);"></div>
+                  <div class="progress-fill"
+                    style="width: 90%; background: linear-gradient(to right, #f59e0b, #fbbf24);"></div>
                 </div>
               </div>
             </div>
@@ -279,7 +291,8 @@
           <div class="card stat-card flex-column">
             <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom: 15px;">
               <h3 class="card-title">Recent Job Matches</h3>
-              <a href="#" class="view-all-link" onclick="switchTab('jobs')">View All <i class="fa-solid fa-arrow-right"></i></a>
+              <a href="#" class="view-all-link" onclick="switchTab('jobs')">View All <i
+                  class="fa-solid fa-arrow-right"></i></a>
             </div>
             <div class="recent-matches-container" id="recentMatchesList">
               <div class="recent-match-item">
@@ -301,14 +314,16 @@
             <div class="banner-content">
               <h3>AI Suggestion</h3>
               <p>Practice System Design to land more high-paying roles.</p>
-              <button class="suggestion-btn" onclick="switchTab('coach')">Start Learning <i class="fa-solid fa-arrow-right"></i></button>
+              <button class="suggestion-btn" onclick="switchTab('coach')">Start Learning <i
+                  class="fa-solid fa-arrow-right"></i></button>
             </div>
             <img src="assets/robot_assistant.png" alt="AI Robot Assistant" class="banner-robot-img">
           </div>
         </div>
 
         <!-- Autopilot Status Banner -->
-        <div class="card glass-card autopilot-floating-panel" id="autopilotStatusCard" style="display:none; margin-top:20px;">
+        <div class="card glass-card autopilot-floating-panel" id="autopilotStatusCard"
+          style="display:none; margin-top:20px;">
           <div id="autopilotStatus"></div>
         </div>
 
@@ -341,8 +356,10 @@
             <div id="uploadStatus"></div>
 
             <div class="action-buttons-row">
-              <button class="primary-btn" onclick="triggerResumeOptimization()"><i class="fa-solid fa-wand-magic-sparkles"></i> AI Optimize Resume</button>
-              <button class="secondary-btn" onclick="downloadResumePDF()"><i class="fa-solid fa-download"></i> Download PDF</button>
+              <button class="primary-btn" onclick="triggerResumeOptimization()"><i
+                  class="fa-solid fa-wand-magic-sparkles"></i> AI Optimize Resume</button>
+              <button class="secondary-btn" onclick="downloadResumePDF()"><i class="fa-solid fa-download"></i> Download
+                PDF</button>
             </div>
           </div>
 
@@ -396,7 +413,8 @@
               <h1>Matched Job Openings</h1>
               <p>Autonomously fetched and ranked specifically for your profile</p>
             </div>
-            <button class="primary-btn pulse" onclick="triggerJobSearch()"><i class="fa-solid fa-magnifying-glass"></i> Autonomous Job Hunt</button>
+            <button class="primary-btn pulse" onclick="triggerJobSearch()"><i class="fa-solid fa-magnifying-glass"></i>
+              Autonomous Job Hunt</button>
           </div>
         </header>
 
@@ -408,7 +426,8 @@
 
           <!-- Job Details Panel -->
           <div class="card glass-card job-details-panel scrollable" id="jobDetailPanel">
-            <p class="placeholder-text text-center">Select a job from the list to view match explanation, generate cover letter, and auto-apply.</p>
+            <p class="placeholder-text text-center">Select a job from the list to view match explanation, generate cover
+              letter, and auto-apply.</p>
           </div>
         </div>
       </section>
@@ -456,7 +475,8 @@
 
           <!-- AI Prep Panel -->
           <div class="card glass-card prep-panel scrollable" id="interviewPrepPanel">
-            <p class="placeholder-text text-center">Select a scheduled interview to load technical preparation materials, practice questions, and HR criteria.</p>
+            <p class="placeholder-text text-center">Select a scheduled interview to load technical preparation
+              materials, practice questions, and HR criteria.</p>
           </div>
         </div>
       </section>
@@ -473,84 +493,88 @@
             <div class="message system">
               <i class="fa-solid fa-robot"></i>
               <div class="message-text">
-                Hello! I am your Supervisor Career Coach Agent. I can help you search jobs, build custom resumes, evaluate skills, or draft cover letters. What would you like to achieve today?
+                Hello! I am your Supervisor Career Coach Agent. I can help you search jobs, build custom resumes,
+                evaluate skills, or draft cover letters. What would you like to achieve today?
               </div>
             </div>
           </div>
 
           <div class="chat-input-row">
-            <input type="text" id="chatInputText" placeholder="Ask Coach advice, or type a command like: 'Analyze my skills gap' or 'Search mid-level node developer jobs'..." onkeydown="if(event.key === 'Enter') sendCoachMessage()">
+            <input type="text" id="chatInputText"
+              placeholder="Ask Coach advice, or type a command like: 'Analyze my skills gap' or 'Search mid-level node developer jobs'..."
+              onkeydown="if(event.key === 'Enter') sendCoachMessage()">
             <button class="primary-btn" onclick="sendCoachMessage()"><i class="fa-regular fa-paper-plane"></i></button>
           </div>
         </div>
       </section>
 
-  <!-- Autopilot Progress Modal -->
-  <div id="autopilotModal" class="autopilot-modal hidden">
-    <div class="autopilot-modal-content">
-      <div class="autopilot-modal-header">
-        <div class="autopilot-avatar-container">
-          <div class="autopilot-avatar-pulse"></div>
-          <i class="fa-solid fa-robot autopilot-robot-icon"></i>
-        </div>
-        <h2>Autopilot Career Agent Online</h2>
-        <p>Your multi-agent AI squad is conducting a full job hunt pipeline.</p>
-      </div>
-      
-      <div class="autopilot-steps-list">
-        <div class="autopilot-step-item pending" id="step-1">
-          <div class="step-status-icon"><i class="fa-regular fa-circle"></i></div>
-          <div class="step-details">
-            <h4>1. Resume Builder Agent</h4>
-            <p>Optimizing achievements and projects based on professional standards.</p>
+      <!-- Autopilot Progress Modal -->
+      <div id="autopilotModal" class="autopilot-modal hidden">
+        <div class="autopilot-modal-content">
+          <div class="autopilot-modal-header">
+            <div class="autopilot-avatar-container">
+              <div class="autopilot-avatar-pulse"></div>
+              <i class="fa-solid fa-robot autopilot-robot-icon"></i>
+            </div>
+            <h2>Autopilot Career Agent Online</h2>
+            <p>Your multi-agent AI squad is conducting a full job hunt pipeline.</p>
           </div>
-        </div>
-        <div class="autopilot-step-item pending" id="step-2">
-          <div class="step-status-icon"><i class="fa-regular fa-circle"></i></div>
-          <div class="step-details">
-            <h4>2. ATS Evaluation Agent</h4>
-            <p>Scanning your updated profile and scoring key skills compatibility.</p>
-          </div>
-        </div>
-        <div class="autopilot-step-item pending" id="step-3">
-          <div class="step-status-icon"><i class="fa-regular fa-circle"></i></div>
-          <div class="step-details">
-            <h4>3. Job Search Planner Agent</h4>
-            <p>Designing search queries and fetching matched opportunities.</p>
-          </div>
-        </div>
-        <div class="autopilot-step-item pending" id="step-4">
-          <div class="step-status-icon"><i class="fa-regular fa-circle"></i></div>
-          <div class="step-details">
-            <h4>4. Job Ranking Agent</h4>
-            <p>Scoring and sorting fetched listings relative to your skillset.</p>
-          </div>
-        </div>
-        <div class="autopilot-step-item pending" id="step-5">
-          <div class="step-status-icon"><i class="fa-regular fa-circle"></i></div>
-          <div class="step-details">
-            <h4>5. Application Decision Agent</h4>
-            <p>Analyzing job fit parameters and determining optimal role match.</p>
-          </div>
-        </div>
-        <div class="autopilot-step-item pending" id="step-6">
-          <div class="step-status-icon"><i class="fa-regular fa-circle"></i></div>
-          <div class="step-details">
-            <h4>6. Cover Letter Agent</h4>
-            <p>Generating a highly-tailored, custom cover letter for the best opening.</p>
-          </div>
-        </div>
-      </div>
-      
-      <div class="autopilot-modal-footer">
-        <div class="progress-bar-container">
-          <div class="progress-bar-fill" id="autopilotProgressBar"></div>
-        </div>
-        <div class="progress-percentage" id="autopilotProgressPercentage">0% Completed</div>
-      </div>
-    </div>
-  </div>
 
-  <script src="app.js"></script>
+          <div class="autopilot-steps-list">
+            <div class="autopilot-step-item pending" id="step-1">
+              <div class="step-status-icon"><i class="fa-regular fa-circle"></i></div>
+              <div class="step-details">
+                <h4>1. Resume Builder Agent</h4>
+                <p>Optimizing achievements and projects based on professional standards.</p>
+              </div>
+            </div>
+            <div class="autopilot-step-item pending" id="step-2">
+              <div class="step-status-icon"><i class="fa-regular fa-circle"></i></div>
+              <div class="step-details">
+                <h4>2. ATS Evaluation Agent</h4>
+                <p>Scanning your updated profile and scoring key skills compatibility.</p>
+              </div>
+            </div>
+            <div class="autopilot-step-item pending" id="step-3">
+              <div class="step-status-icon"><i class="fa-regular fa-circle"></i></div>
+              <div class="step-details">
+                <h4>3. Job Search Planner Agent</h4>
+                <p>Designing search queries and fetching matched opportunities.</p>
+              </div>
+            </div>
+            <div class="autopilot-step-item pending" id="step-4">
+              <div class="step-status-icon"><i class="fa-regular fa-circle"></i></div>
+              <div class="step-details">
+                <h4>4. Job Ranking Agent</h4>
+                <p>Scoring and sorting fetched listings relative to your skillset.</p>
+              </div>
+            </div>
+            <div class="autopilot-step-item pending" id="step-5">
+              <div class="step-status-icon"><i class="fa-regular fa-circle"></i></div>
+              <div class="step-details">
+                <h4>5. Application Decision Agent</h4>
+                <p>Analyzing job fit parameters and determining optimal role match.</p>
+              </div>
+            </div>
+            <div class="autopilot-step-item pending" id="step-6">
+              <div class="step-status-icon"><i class="fa-regular fa-circle"></i></div>
+              <div class="step-details">
+                <h4>6. Cover Letter Agent</h4>
+                <p>Generating a highly-tailored, custom cover letter for the best opening.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="autopilot-modal-footer">
+            <div class="progress-bar-container">
+              <div class="progress-bar-fill" id="autopilotProgressBar"></div>
+            </div>
+            <div class="progress-percentage" id="autopilotProgressPercentage">0% Completed</div>
+          </div>
+        </div>
+      </div>
+
+      <script src="app.js"></script>
 </body>
+
 </html>
